@@ -1,6 +1,6 @@
 {
-  "version": "1.4.59",
-  "name": "Total Live Chat 1.4.59",
-  "notes": "Overlay de espectadores: os numeros (por plataforma, total e rotulo Total) agora tem contorno escuro, mantendo a leitura com fundo branco no OBS.",
-  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.59"
+  "version": "1.4.60",
+  "name": "Total Live Chat 1.4.60",
+  "notes": "Overlay de espectadores: número de cada plataforma aumentado de 24px para 30px (total continua em 24px).",
+  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.60"
 }
