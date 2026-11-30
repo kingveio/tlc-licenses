@@ -1,6 +1,6 @@
 {
-  "version": "1.4.60",
-  "name": "Total Live Chat 1.4.60",
-  "notes": "Overlay de espectadores: número de cada plataforma aumentado de 24px para 30px (total continua em 24px).",
-  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.60"
+  "version": "1.4.61",
+  "name": "Total Live Chat 1.4.61",
+  "notes": "Login: melhorias no fluxo de ativação e no tratamento de erros de conexão.\nSuporte a erros: agora é possível reportar falhas diretamente pela janela de ativação.",
+  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.61"
 }
