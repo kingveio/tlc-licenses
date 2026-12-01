@@ -1,6 +1,6 @@
 {
-  "version": "1.4.61",
-  "name": "Total Live Chat 1.4.61",
-  "notes": "Login: melhorias no fluxo de ativação e no tratamento de erros de conexão.\nSuporte a erros: agora é possível reportar falhas diretamente pela janela de ativação.",
-  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.61"
+  "version": "1.4.62",
+  "name": "Total Live Chat 1.4.62",
+  "notes": "Login: melhorias na renovação automática da Twitch, usando um aplicativo público (sem necessidade de senha de API).\nEstatísticas anônimas de uso do programa, com contador disponível para o site.",
+  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.62"
 }
