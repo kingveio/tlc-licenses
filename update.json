@@ -1,6 +1,6 @@
 {
-  "version": "1.4.64",
-  "name": "Total Live Chat 1.4.64",
-  "notes": "Interface: aba Chat rolável e janela um pouco mais alta, evitando que os links do overlay e dos espectadores fiquem cortados.",
-  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.64"
+  "version": "1.4.65",
+  "name": "Total Live Chat 1.4.65",
+  "notes": "Login: a primeira ativação é feita pelo próprio usuário com nome, e-mail e chave. Trocas de máquina depois disso entram na fila e exigem liberação manual. Login: mensagem específica quando o computador atual não está autorizado, com orientação para enviar o código pelo suporte.",
+  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.65"
 }
