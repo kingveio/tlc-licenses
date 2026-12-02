@@ -1,6 +1,6 @@
 {
-  "version": "1.4.65",
-  "name": "Total Live Chat 1.4.65",
-  "notes": "Login: a primeira ativação é feita pelo próprio usuário com nome, e-mail e chave. Trocas de máquina depois disso entram na fila e exigem liberação manual. Login: mensagem específica quando o computador atual não está autorizado, com orientação para enviar o código pelo suporte.",
-  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.65"
+  "version": "1.4.66",
+  "name": "Total Live Chat 1.4.66",
+  "notes": "Estatísticas: contador simplificado para mostrar apenas o total de usuários cadastrados, com consumo de KV reduzido.",
+  "download_url": "https://raw.githubusercontent.com/kingveio/tlc-licenses/main/TotalLiveChat_Instalador.exe?v=1.4.66"
 }
